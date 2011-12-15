@@ -6,13 +6,12 @@ Dnvme is a test driver with a goal to verify hardware compliance against a writt
 
 # Introduction
 [Design]
-
-[Unit Tests](https://github.com/nvmecompliance/tnvme/wiki/Test-Strategy)  
 [Coding Standards](https://github.com/nvmecompliance/tnvme/wiki/Coding-Standards)  
+[Unit Tests](https://github.com/nvmecompliance/tnvme/wiki/Test-Strategy)  
 
 # Jump In
 [Compiling](https://github.com/nvmecompliance/tnvme/wiki/Compiling)  
 [Executing](https://github.com/nvmecompliance/tnvme/wiki/Executing)  
 [Code Browsing] (Link for doxygen)
 
-# Process for Contributing Stuff
+# Submitting your patches
