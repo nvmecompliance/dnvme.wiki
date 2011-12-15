@@ -5,7 +5,7 @@ Dnvme logic is platform specific which supports kernel versions 2.6.35 and highe
 Dnvme is a test driver with a goal to verify hardware compliance against a written set of specifications. Functionality, not speed, was the main target for the driver. It was seen that satisfying both speed and functionality could not be addressed simultaneously in all aspects of this design. Thus when a decision had to be made as to which one to choose, functionality always won. As a result we ended up making dnvme driver a character driver rather than a block driver with an advanced range of IOCTL's to improve user space control required for testing.
 
 # Introduction
-[Design]
+[Design] (https://github.com/nvmecompliance/dnvme/wiki/Design)  
 [Coding Standards](https://github.com/nvmecompliance/tnvme/wiki/Coding-Standards)  
 [Unit Tests](https://github.com/nvmecompliance/tnvme/wiki/Test-Strategy)  
 
