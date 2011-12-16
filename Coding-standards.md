@@ -24,7 +24,8 @@ Do not leave whitespace dangling off the ends of lines!
 Lines are 80 characters; not longer.
 
 Rationale:
-1. Some people like to tile their 24" screens with a 6x4 matrix of 80x24 xterms and use vi in all of them.  The best way to punish them is to let them keep doing it.
+
+1. Some people like to tile their 24" screens with a 6x4 matrix of 80x24 xterms and use vi in all of them.The best way to punish them is to let them keep doing it.
 2. Code and especially patches is much more readable if limited to a sane line length.  Eighty is traditional.
 
 ## Naming
