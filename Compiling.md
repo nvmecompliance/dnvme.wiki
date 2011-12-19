@@ -8,7 +8,7 @@ Before forking and cloning nvmecompliance to a local system, the hosting environ
     Install doxygen
         * v/1.7.1
 
-The Linux make system is utilized with a default target to allow compiling the tnvme application. Other targets of interest are as follows:
+The Linux make system is utilized with a default target to allow compiling the dnvme. Other targets of interest are as follows:
 
     clean
         * removes object files
@@ -19,6 +19,5 @@ The Linux make system is utilized with a default target to allow compiling the t
         * removes RPM package manager produced files
     doc
         * Creates doxygen HTML output files from the source code files
-            - Reference shell script tnvme/classHierarchy.sh to view the output from this action
     rpm
         * Create RPM package manager files to allow installing tnvme to a target system
