@@ -13,4 +13,4 @@ Dnvme is a test driver with a goal to verify hardware compliance against a writt
 [Code Browsing] (Link for doxygen)
 
 # Patches
-[Submitting Patches] (https://github.com/nvmecompliance/dnvme/wiki/Submitting_Patches)  
+[Submitting Patches] (https://github.com/nvmecompliance/dnvme/wiki/Submitting-Patches)  
