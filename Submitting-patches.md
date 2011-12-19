@@ -2,7 +2,7 @@
 
 Please use the script checkpatch.pl in the scripts directory to check for coding standards. Also its a good practice to run the code changes by unit tests before submitting the patches.
 
-## Unit tests
+## Unit Tests
 
 1. Unit tests are present inside the dnvme repo under unittest directory.
 2. Unit tests are created to check specific functionality of the dnvme IOCTL. Whenever a code change is done to dnvme its imperative to add unit tests to test.c (inside dnvme/uinttest) and do the verification before submitting the patches. Also all the existing unit test cases should be run against the change.
