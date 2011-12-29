@@ -1,4 +1,4 @@
-The detailed design of the dnvme is thoroughly documented at "xxx". Following are the basic subsections of the design document:
+The detailed design of the dnvme is thoroughly documented at "https://github.com/nvmecompliance/dnvme/tree/master/Doc". Following are the basic subsections of the design document:
 
 1. Global structures used inside the dnvme driver have been defined at the start of the document.
 2. Then we describe the reason for the members, what role they will take, what type they will be and the possible valid values for the same.
