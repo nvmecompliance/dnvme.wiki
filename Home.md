@@ -36,5 +36,8 @@ Dnvme is a test driver with a goal to verify hardware compliance against a writt
 # Jump In
 [Compiling] (https://github.com/nvmecompliance/dnvme/wiki/Compiling)  
 
+# General Architectural Details
+[Interrupts](https://github.com/nvmecompliance/dnvme/wiki/Interrupts)  
+
 # Patches
 [Submitting Patches] (https://github.com/nvmecompliance/dnvme/wiki/Submitting-Patches)  
