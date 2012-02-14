@@ -24,10 +24,10 @@ IF the DUT requires placing another CE into the CQ and the associated IRQ is cur
 2. If previous rule does not apply, then a reap action regardless of how many CE's it has reaped from a CQ causes the IRQ to become unmasked which triggers the DUT to reset the pending bit, after it re-generates a new IRQ.
 
 ## MSI-multi Specifics
-TBD
+dnvme supports this IRQ scheme, however the testing of this logic has not been possible. Further verification will be needed in the future, perhaps as real world hardware becomes available. The detail of this scheme will be detailed at that time.
 
 ## MSI-single Specifics
-TBD
+dnvme supports this IRQ scheme, however the testing of this logic has not been possible. Further verification will be needed in the future, perhaps as real world hardware becomes available. The detail of this scheme will be detailed at that time.
 
 
 
