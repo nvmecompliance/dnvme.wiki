@@ -1,6 +1,4 @@
 You might be interested in the interrupts as they relate to a test developer. In this case refer to [tvnme interrupts](https://github.com/nvmecompliance/tnvme/wiki/Interrupts). The discussion here is strictly related to the point of view from dnvme. 
 
-
-
-## The Basics
-The basic idea behind a command class is to allow a test to instantiate one and in doing so creates the logic to build upon. The initial creation of an object does not guarantee it is a completely operational resource. In most cases there will be missing components, and if it is used as
+## MSI-X
+When a DUT places a CE into any CQ it may have to generate an IRQ, if and only if IRQ's are enabled in the DUT by the MSIXCAP.MXC.MXE bit, and the CQ to which the CE is placed is using IRQ's. At this point an IRQ still won't be generated if the IRQ associated with the CE is masked. The masking can occur globally by MSIXCAP.MXC.FM or individually by the mask bit in the MSI-X table pointed to by MSIXCAP.MTAB. When an IRQ scheme is active by calling 
