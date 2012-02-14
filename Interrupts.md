@@ -20,8 +20,14 @@ An IRQ is masked by the OS when the top-half is called, i.e. the device specific
 
 IF the DUT requires placing another CE into the CQ and the associated IRQ is currently masked then the DUT will set the appropriate pending bit pointed to by MSIXCAP.MPBA. The pending bit stays set until 1 of following actions occur.
 
-1. The CQ's head-ptr doorbell register is written by a reap action and indicates to the DUT that **all CE's from all CQ's** associated with that IRQ are empty, then and only then the DUT resets the pending bit.
-2. A reap action always causes the IRQ to become unmasked which causes the DUT to fire another IRQ and reset the pending bit.
+1. The CQ's head-ptr doorbell register is written by a reap action and indicates to the DUT that **all CE's from all CQ's** associated with that IRQ are empty, then the DUT resets the pending bit. A new IRQ is not generated.
+2. If previous rule does not apply, then a reap action regardless of how many CE's it has reaped from a CQ causes the IRQ to become unmasked which triggers the DUT to reset the pending bit, after it re-generates a new IRQ.
+
+## MSI-multi Specifics
+TBD
+
+## MSI-single Specifics
+TBD
 
 
 
