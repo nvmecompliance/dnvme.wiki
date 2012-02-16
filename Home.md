@@ -29,6 +29,14 @@ Dnvme logic is platform specific and targets Linux kernel versions based on 2.6.
 
 Dnvme is a test driver with a goal to verify hardware compliance against a written set of specifications. Functionality, not speed, was the main target for the driver. It was seen that satisfying both speed and functionality could not be addressed simultaneously in all aspects of this design. Thus when a decision had to be made as to which one to choose, functionality always won. As a result we ended up making dnvme driver a character driver rather than a block driver with an advanced range of IOCTL's to improve user space control required for testing.
 
+# Your Workflow
+1) Learn git; find a tutorial  
+2) [Create an account](https://github.com/plans) on github  
+3) [Fork repos(s)](http://help.github.com/fork-a-repo) of interest  
+&nbsp;&nbsp;&nbsp;&nbsp;a) After forking, clone the repo(s) on a local machine.  
+4) Modify code, commit, and push to the local repo(s); normal git usage.  
+5) [Contribute](http://help.github.com/send-pull-requests) your logic to the mainline github repo(s)  
+
 # Introduction
 [Design] (https://github.com/nvmecompliance/dnvme/wiki/Design)  
 [Coding Standards] (https://github.com/nvmecompliance/dnvme/wiki/Coding-Standards)  
