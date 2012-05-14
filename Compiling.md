@@ -23,6 +23,9 @@ The Linux make system is utilized with a default target to allow compiling the d
     rpm
         * Create RPM package manager files to allow installing tnvme to a target system
 
-# Troubleshooting
+# Troubleshooting compile errors
+    Anything related to the kernel is declared in headers found in the kernel source tree that you should have set up and configured in /usr/src/<linux-headers>. First step is to download the required headers preferably using synaptic package manager and making sure that you have sudo permissions to compile and this should work.
+Generally you should not do 'sudo make clean'. If you do this then it will wipe required files from your src linux-headers and you will get compilation errors which can be resolved if you again download the headers using synaptic package manager.
+
 Note:- 
 Makefile uses two flags -DDEBUG and -DQEMU. DEBUG flag is used to get syslogs useful for debugging. QEMU flag should be used when the underlying device under test is not an actual hardware but an emulated hardware using QEMU. This flag converts 64 bits reads/writes to register space of the emulated NVME device into two 32 bit reads/writes respectivley, since the version of QEMU against which the driver was developed does not support 64 bit reads/writes.
