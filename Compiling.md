@@ -11,7 +11,7 @@ Before forking and cloning nvmecompliance to a local system, the hosting environ
 # Make targets
 The Linux make system is utilized with a default target to allow compiling the dnvme. Other targets of interest are as follows:
 
-    clean
+    clean (don't use sudo)
         * removes object files
         * removes intermediate output files
     clobber
