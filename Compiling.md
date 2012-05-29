@@ -32,4 +32,4 @@ Makefile uses two flags -DDEBUG and -DQEMU.
 
 1. DEBUG flag is used to get syslogs useful for debugging. 
 
-2. QEMU flag should be used when the underlying device under test is not an actual hardware but an emulated hardware using QEMU. This flag converts 64 bits reads/writes to register space of the emulated NVME device into two 32 bit reads/writes respectivley, since the version of QEMU against which the driver was developed does not support 64 bit reads/writes.
+2. QEMU flag should be used when the underlying device under test is not an actual hardware but an emulated hardware using QEMU. This flag converts 64 bits reads/writes to register space of the emulated NVME device into two 32 bit reads/writes respectivley, since the version of QEMU against which the driver was developed does not support 64 bit reads/writes. If your underlying device is an actual hardware then this flag should not be used.
